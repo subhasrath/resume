@@ -1,3 +1,4 @@
+
 import { Injectable, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { ResumeData } from '../models/resume-model';
@@ -7,6 +8,9 @@ import { ResumeData } from '../models/resume-model';
 })
 export class ResumeService {
   private readonly http = inject(HttpClient);
+
+  readonly loading = signal(true);
+  readonly loadError = signal(false);
 
   readonly resume = signal<ResumeData>({
     personal: {
@@ -22,31 +26,35 @@ export class ResumeService {
       summary: '',
       availability: '',
     },
-
     experience: [],
-
     skills: [],
-
     projects: [],
-
     education: [],
     languages: [],
-    interests: []
+    interests: [],
   });
 
   constructor() {
     this.loadResumeData();
   }
 
-  private loadResumeData(): void {
-    this.http.get<ResumeData>('assets/data/resume.json').subscribe({
-      next: (data) => {
-        this.resume.set(data);
-      },
+  loadResumeData(): void {
+    this.loading.set(true);
+    this.loadError.set(false);
 
-      error: (err) => {
-        console.error('Failed to load resume data:', err);
-      },
-    });
+    this.http
+      .get<ResumeData>('assets/data/resume.json')
+      .subscribe({
+        next: data => {
+          this.resume.set(data);
+          this.loading.set(false);
+        },
+        error: error => {
+          console.error('Failed to load resume data:', error);
+
+          this.loadError.set(true);
+          this.loading.set(false);
+        },
+      });
   }
 }
