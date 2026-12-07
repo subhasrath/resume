@@ -86,13 +86,16 @@
     {
       "name": "UI Technologies",
       "skills": [
-        "Angular"
+        "Angular",
+        "TailwindCSS"
       ]
     },
     {
       "name": "Databases",
       "skills": [
-        "Postgres"
+        "Postgres",
+        "DB2",
+        "MySQL"
       ]
     },
     {
