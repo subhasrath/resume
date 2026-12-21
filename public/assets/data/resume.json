@@ -2,69 +2,62 @@
   "personal": {
     "name": "Subhas Chandra Rath",
     "shortName": "SR",
-    "title": "Software Developer",
+    "title": "Java Full Stack Developer",
     "location": "Chaktarowan, Haldia, 721607, West Bengal, India",
     "email": "subhas.rath15@gmail.com",
     "phone": "+91 8967814422",
     "github": "https://github.com/subhasrath",
     "linkedin": "https://linkedin.com/in/subhas-chandra-rath-40b17a172",
     "resumeUrl": "assets/pdf/Subhas_Chandra_Rath_Resume.pdf",
-    "summary": "Software developer with 4+ years of hands-on experience in developing Web and Enterprise Applications using backend technologies like Spring, Spring Boot, Java, J2EE, and frontend frameworks like Angular.",
+    "summary": "Java Full Stack Developer with 4+ years of experience building and maintaining enterprise applications using Java, Spring Boot, Angular and Microservices Architecture. Experienced in large-scale Port Operation & Management ERP solutions covering Establishment, Payroll, P&IR, Electricity Billing, Land & Estate Management and Pension Processing. Hands-on with full-stack development, production issue resolution, requirement analysis, unit testing using JUnit and Mockito, and delivering scalable backend solutions. Experienced in AI-assisted development with a focus on code quality, validation and maintainability.",
     "availability": "Open to opportunities"
   },
   "experience": [
     {
-      "company": "Akiko Sherman Infotech Pvt. Ltd.",
-      "position": "Software Developer",
-      "startDate": "March 2023",
-      "endDate": "Present",
-      "location": "India",
-      "description": [
-        "Maintaining and improving the performance of existing software.",
-        "Designing and updating software databases.",
-        "Recommending improvements to existing software programs as necessary."
-      ],
-      "technologies": [
-        "Java",
-        "Spring",
-        "Spring Boot",
-        "Angular"
-      ]
-    },
-    {
-      "company": "Velocis Systems Pvt. Ltd.",
-      "position": "Software Application Support Engineer",
-      "startDate": "October 2022",
-      "endDate": "March 2023",
-      "location": "India",
-      "description": [
-        "Maintaining and improving the performance of existing software.",
-        "Designing and updating software databases.",
-        "Recommending improvements to existing software programs as necessary."
-      ],
-      "technologies": [
-        "Java",
-        "J2EE",
-        "Spring",
-        "Angular"
-      ]
-    },
-    {
-      "company": "Pioneer E Solutions",
-      "position": "Software Application Developer",
+      "company": "NIC Port ERP",
+      "position": "Software Developer — Full Stack",
       "startDate": "January 2022",
-      "endDate": "September 2022",
-      "location": "India",
+      "endDate": "Present",
+      "location": "Haldia, India",
+      "note": "Employed through payroll partners on a single project",
+      "employers": [
+        {
+          "company": "Pioneer e Solutions",
+          "position": "Software Application Engineer",
+          "period": "Jan 2022 – Oct 2022"
+        },
+        {
+          "company": "Velocis Systems Pvt. Ltd.",
+          "position": "Software Application Support Engineer",
+          "period": "Oct 2022 – Mar 2023"
+        },
+        {
+          "company": "Akiko Sherman InfoTech Pvt. Ltd.",
+          "position": "Software Developer",
+          "period": "Apr 2023 – Present"
+        }
+      ],
       "description": [
-        "Maintaining and improving the performance of existing software.",
-        "Designing and updating software databases.",
-        "Recommending improvements to existing software programs as necessary."
+        "Collaborated with departmental stakeholders to gather business requirements, analyze existing workflows, and translate operational needs into application enhancements and database changes.",
+        "Developed Spring Boot microservices and REST APIs to implement business rules and streamline data handling across HR, payroll, billing, and land-estate modules.",
+        "Engineered Angular components, services, reactive forms, and routing to support departmental data entry, search, reporting, and business workflows.",
+        "Implemented database tables, persistence layers, and data-access logic using Hibernate/JPA across PostgreSQL and MySQL.",
+        "Optimized complex SQL queries, joins, subqueries and database operations to improve query execution time and overall API response performance.",
+        "Built departmental business reports using i-net Clear Reports to support operational reporting requirements.",
+        "Executed REST API validation using Postman, managed application builds using Git and Maven, and supported Docker-based deployments.",
+        "Leveraged GitHub Copilot, ChatGPT and Claude to accelerate boilerplate development, SQL drafting, refactoring, and unit-test preparation while reviewing and validating generated code.",
+        "Mentored 1–2 junior developers on Spring Boot, Angular, Mockito, and Git; reviewed pull requests and coordinated application enhancements within the development team."
       ],
       "technologies": [
-        "Java",
-        "J2EE",
-        "Spring",
-        "Angular"
+        "Java 17",
+        "Spring Boot 3.x",
+        "Microservices",
+        "Angular",
+        "PostgreSQL",
+        "MySQL",
+        "Docker",
+        "Maven",
+        "Git"
       ]
     }
   ],
@@ -72,30 +65,51 @@
     {
       "name": "Programming Languages",
       "skills": [
-        "Java",
+        "Java 8/17",
+        "Core Java",
+        "Collections",
+        "Stream API",
+        "Multithreading",
+        "TypeScript",
         "JavaScript"
       ]
     },
     {
-      "name": "Frameworks",
+      "name": "Frontend",
       "skills": [
-        "Spring MVC",
-        "Spring Boot"
+        "Angular",
+        "TypeScript",
+        "RxJS",
+        "Bootstrap",
+        "Flowbite",
+        "TailwindCSS"
       ]
     },
     {
-      "name": "UI Technologies",
+      "name": "Backend",
       "skills": [
-        "Angular",
-        "TailwindCSS"
+        "Spring Boot 3.x",
+        "Spring MVC",
+        "Spring Security",
+        "Hibernate",
+        "Spring Data JPA"
+      ]
+    },
+    {
+      "name": "Architecture",
+      "skills": [
+        "Microservices Architecture",
+        "RESTful APIs",
+        "API Integration",
+        "Service-to-Service Communication"
       ]
     },
     {
       "name": "Databases",
       "skills": [
-        "Postgres",
-        "DB2",
-        "MySQL"
+        "PostgreSQL",
+        "MySQL",
+        "IBM DB2"
       ]
     },
     {
@@ -105,103 +119,125 @@
       ]
     },
     {
-      "name": "Server",
+      "name": "Tools & DevOps",
       "skills": [
-        "Apache Tomcat"
+        "Git",
+        "GitHub",
+        "Maven",
+        "Docker",
+        "Apache Tomcat",
+        "Spring Tool Suite",
+        "Eclipse",
+        "IntelliJ IDEA",
+        "VS Code"
       ]
     },
     {
-      "name": "Development Tools",
+      "name": "Testing & API Docs",
       "skills": [
-        "Eclipse"
+        "Mockito",
+        "JUnit",
+        "Postman",
+        "Swagger"
+      ]
+    },
+    {
+      "name": "AI-Assisted Development",
+      "skills": [
+        "GitHub Copilot",
+        "ChatGPT",
+        "Claude"
       ]
     }
   ],
   "projects": [
     {
-      "name": "Port Operation and Management System for Haldia Dock Complex",
+      "name": "Port Operation & Management System (POMS) for Haldia Dock Complex",
       "period": "January 2022 — Present",
-      "company": "NIC (National Informatics Centre)",
-      "description": "Analyzing requirements, documenting and coding requirements, developing and maintaining the application, enhancing existing modules, coordinating tasks with team members, and communicating with clients to understand requirements.",
+      "company": "NIC (National Informatics Centre), Kolkata",
+      "description": "Intranet-based ERP solution for Haldia Dock Complex that automates port business operations on a centralized database and integrated web-based application. Role: Full-Stack Developer (Java, Spring Boot & Angular) in a team of 15.",
       "details": [
-        "Developed various statistical reports using i-net Clear Reports.",
-        "Development and maintenance of existing modules.",
-        "Development and enhancement of existing functionality.",
-        "Coordinating and communicating tasks with other team members.",
-        "Participating in meetings to understand client requirements."
+        "Modules: Marine Operations, Shipping & Cargo Handling, Finance, Land & Estate, Quarter & Building, Hospital, Personnel & Industrial Relations, and Material Management.",
+        "Designed, developed, and maintained RESTful APIs and microservices-based backend business logic using Java 17, Spring Boot 3.x, Spring MVC, and Spring Data JPA.",
+        "Implemented application security and role-based access control using Spring Security.",
+        "Developed and maintained responsive frontend components using Angular, TypeScript and Flowbite.",
+        "Developed and maintained departmental and management reports using i-net Clear Reports Designer.",
+        "Establishment: built leave management (casual, earned, medical), overtime booking, shift management, roster-off, holiday configuration and daily attendance workflows.",
+        "Payroll: maintained earnings, deductions, salary calculations and payslip generation; integrated employee and payroll data from Personnel and Finance divisions.",
+        "P&IR: enhanced recruitment planning, legal cases, industrial relations, disciplinary monitoring, training plans, and employee settlements.",
+        "Electricity Billing: managed consumer and meter records, monthly readings, tariff configurations, meter rent, and chargeable-unit calculations; implemented billing rules for employee, non-employee and temporary consumers.",
+        "Land & Estate: created Angular interfaces for short-term and long-term arrangements, tenure management, and property allotments; enhanced building and residential-quarter screens.",
+        "Pension Processing: maintained monthly pension workflows including family pension, gratuity, and commutation calculations.",
+        "Participated in application demonstrations and provided technical support and training to end users."
       ],
       "technologies": [
-        "Java",
-        "J2EE",
-        "Spring",
-        "Spring Boot",
+        "Java 17",
+        "Spring Boot 3.x",
+        "Microservices",
+        "Spring MVC",
+        "Spring Data JPA",
+        "Spring Security",
+        "Hibernate",
+        "PostgreSQL",
+        "IBM DB2",
         "Angular",
-        "Postgres",
+        "TypeScript",
+        "Flowbite",
+        "HTML5",
+        "CSS3",
+        "REST APIs",
         "i-net Clear Reports",
-        "Apache Tomcat"
+        "IntelliJ IDEA",
+        "VS Code"
       ],
       "github": "",
       "live": "",
       "featured": true
     },
     {
-      "name": "Online Examination System",
-      "period": "July 2018 — July 2019",
-      "company": "B.Tech Project",
-      "description": "An online examination system developed as part of the B.Tech project.",
+      "name": "SMPT Mobile App",
+      "period": "",
+      "company": "Haldia Dock Complex",
+      "description": "Mobile application enabling port users to access various port-related services.",
       "details": [
-        "HTML, CSS, JavaScript, PHP, MySQL"
+        "Delivered full-stack functionality for the mobile application.",
+        "Built Angular frontend components and integrated Spring Boot REST APIs for backend communication.",
+        "Implemented backend persistence and data-handling logic using JPA and PostgreSQL."
       ],
       "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "PHP",
-        "MySQL"
+        "Java",
+        "Spring Boot",
+        "JPA",
+        "Angular",
+        "TypeScript",
+        "Flowbite",
+        "PostgreSQL",
+        "REST APIs"
       ],
       "github": "",
       "live": "",
-      "featured": false
-    },
-    {
-      "name": "IoT based Intelligent Traffic Management System",
-      "period": "January 2020 — September 2021",
-      "company": "M.Tech Project",
-      "description": "An IoT-based intelligent traffic management system developed as part of the M.Tech project.",
-      "details": [
-        "Project developed using an Arduino board.",
-        "Backend programming using C and C++."
-      ],
-      "technologies": [
-        "Arduino",
-        "C",
-        "C++",
-        "IoT"
-      ],
-      "github": "",
-      "live": "",
-      "featured": false
+      "featured": true
     }
   ],
   "education": [
     {
       "degree": "M.Tech. in Computer Science and Engineering",
-      "institution": "Haldia Institute of Technology",
+      "institution": "Haldia Institute of Technology (WBUT)",
       "location": "Haldia, India",
       "startDate": "July 2019",
       "endDate": "September 2021",
       "year": "2021",
-      "grade": "CGPA: 8.76",
+      "grade": "CGPA: 8.76 (80.1%)",
       "description": "Master of Technology"
     },
     {
       "degree": "B.Tech. in Computer Science and Engineering",
-      "institution": "Haldia Institute of Technology",
+      "institution": "Haldia Institute of Technology (WBUT)",
       "location": "Haldia, India",
       "startDate": "June 2016",
       "endDate": "July 2019",
       "year": "2019",
-      "grade": "CGPA: 6.64",
+      "grade": "CGPA: 6.64 (58.9%)",
       "description": "Bachelor of Technology"
     },
     {
@@ -212,17 +248,17 @@
       "endDate": "July 2015",
       "year": "2015",
       "grade": "Percentage: 68.8%",
-      "description": "Diploma in Computer Science and Technology"
+      "description": "West Bengal State Council of Technical Education"
     },
     {
-      "degree": "Secondary Education",
+      "degree": "Secondary Education (Class 10)",
       "institution": "Haldia Govt. Spon. Vivekananda Vidya Bhaban",
       "location": "Haldia, India",
       "startDate": "January 2009",
       "endDate": "April 2010",
       "year": "2010",
       "grade": "Percentage: 61.12%",
-      "description": "Secondary Education"
+      "description": "West Bengal Board of Secondary Education"
     }
   ],
   "languages": [

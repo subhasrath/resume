@@ -70,7 +70,7 @@ export class Resume implements AfterViewInit, OnDestroy {
       (now.getFullYear() - start.getFullYear()) * 12 +
       (now.getMonth() - start.getMonth());
 
-    return Math.max(0, months / 12);
+    return Math.max(0, Math.floor(months / 12));
   });
 
   private revealObserver?: IntersectionObserver;
