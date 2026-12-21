@@ -20,6 +20,8 @@ export interface Experience {
   location: string;
   description: string[];
   technologies: string[];
+  note?: string;
+  employers?: { company: string; position: string; period: string }[];
 }
 
 export interface Project {
